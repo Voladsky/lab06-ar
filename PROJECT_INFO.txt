@@ -1,0 +1,7 @@
+StickyAR source project
+SceneView: 4.18.0
+Android Gradle Plugin: 8.13.2
+Kotlin: 2.2.21
+compileSdk: 36
+Gradle distribution: 8.13
+minSdk: 24
